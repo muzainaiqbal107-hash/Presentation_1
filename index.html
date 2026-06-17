@@ -9,11 +9,10 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-        <link rel="stylesheet"
-href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 </head>
 
 <body>
@@ -31,10 +30,10 @@ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 
                 <nav class="navbar">
                     <ul>
-                        <li><a href="#">Home</a></li>
-                        <li><a href="#">Menu</a></li>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Contact Us</a></li>
+                        <li class="nav-li"><a href="#">Home</a></li>
+                        <li class="nav-li"><a href="#">Menu</a></li>
+                        <li class="nav-li"><a href="#">About Us</a></li>
+                        <li class="nav-li"><a href="#">Contact Us</a></li>
                     </ul>
                 </nav>
 
@@ -50,7 +49,7 @@ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 
         <!--*Hero-Section***  -->
 
-        <div class="hero-content">
+        <div class="hero-content" data-aos="fade-right">
             <h3>We've got your morning covered with</h3>
 
             <h1>Coffee</h1>
@@ -66,34 +65,32 @@ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 
     </section>
 
-    <!-- *Header Compelet* -->
-<div class="sec-section">
-    <div>
-        <h1>Discover the best coffee</h1>
-        <p>Bean Scene is a coffee shop that provides you with quality coffee that helps boost your productivity and
+    <!-- Header Compelet -->
+    <!-- seconed-section -->
+    <div class="sec-section">
+        <div class="seconed-sec" data-aos="fade-right">
+            <h1>Discover the best  <span class="span-h1">coffee</span></h1>
+            <p>Bean Scene is a coffee shop that provides you with quality coffee that helps boost your productivity and
                 helps build your mood. Having a cup of coffee is good, but having a cup of real coffee is greater. There
                 is no doubt that you will enjoy this coffee more than others you have ever tasted.</p>
-        <button>Learn More</button>
-    </div>
+            <button>Learn More</button>
+        </div>
 
-    <div>
-        <img src="sec-img-cup.jpg" alt="coffee">
-    </div>
+        <div data-aos="fade-left">
+            <img src="sec-img-cup.jpg" alt="coffee">
+        </div>
 
-    <div class="coffee-blas">
-        <img src="side-coffee.png" alt="">
     </div>
-</div>
-    <!-- **third-section** -->
+    <!-- third-section -->
 
     <section class="third-section">
 
-        <h1>Enjoy a new blend of coffee style</h1>
+        <h1 data-aos="fade-top">Enjoy a new blend of coffee style</h1>
         <p>Explore all flavours of coffee with us. There is always a new cup worth experiencing</p>
 
         <div class="cards">
 
-            <div class="card" style="width: 18rem;">
+            <div class="card" data-aos="fade-right" style="width: 18rem;">
                 <div>
                     <img src="/card-1.jpg " class="card-img-top" alt="#">
                     <div class="card-body">
@@ -107,7 +104,7 @@ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 
             </div>
 
-            <div class="card" style="width: 18rem;">
+            <div class="card" data-aos="fade-left" style="width: 18rem;">
                 <div>
                     <img src="/card-2.jpg " class="card-img-top" alt="#">
                     <div class="card-body">
@@ -119,7 +116,7 @@ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
                 <button class="order-btn">Order Now</button>
             </div>
 
-            <div class="card" style="width: 18rem;">
+            <div class="card" data-aos="fade-right" style="width: 18rem;">
                 <div>
                     <img src="/card-3.jpg " class="card-img-top" alt="#">
                     <div class="card-body">
@@ -131,7 +128,7 @@ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
                 <button class="order-btn">Order Now</button>
             </div>
 
-            <div class="card" style="width: 18rem;">
+            <div class="card" data-aos="fade-left" style="width: 18rem;">
                 <div>
                     <img src="/card-4.jpg " class="card-img-top" alt="#">
                     <div class="card-body">
@@ -146,36 +143,36 @@ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
         </div>
     </section>
 
-    <!-- **Fourth-section** -->
+    <!-- **Fourth-section -->
     <section class="Fourth-section ">
 
 
         <div class="title-section">
-            <h1>Why are we different?</h1>
+            <h1 data-aos="fade-top">Why are we different?</h1>
             <p>We don't just make your coffee, we make your day!</p>
         </div>
 
         <div class="benefits">
 
-            <div class="benefit-card" data-aos="fade-right">
+            <div class="benefit-card" data-aos="fade-left">
                 <img src="/benefits-1.png" alt="">
                 <h3>Supreme Beans</h3>
                 <p>Beans that provides great taste</p>
             </div>
 
-            <div class="benefit-card" data-aos="fade-right">
+            <div class="benefit-card">
                 <img src="/benefits-2.png" alt="">
                 <h3>High Quality</h3>
                 <p>We provide the highest quality</p>
             </div>
 
-            <div class="benefit-card" data-aos="fade-right">
+            <div class="benefit-card" data-aos="fade-left">
                 <img src="/benefits-3.png" alt="">
                 <h3>Extraordinary</h3>
                 <p>Coffee like you have never tasted</p>
             </div>
 
-            <div class="benefit-card" data-aos="fade-right">
+            <div class="benefit-card">
                 <img src="/benefits-4.png" alt="">
                 <h3>Affordable Price</h3>
                 <p>Our Coffee prices are easy to afford</p>
@@ -185,38 +182,35 @@ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 
         <div class="title-section-2">
             <p>Great ideas start with great coffee, Lets help you achieve tha </p>
-            <h1>Get started today.</h1>
+            <h1 data-aos="fade-top">Get started today.</h1>
             <button>Join Us</button>
 
         </div>
 
     </section>
 
-    <!-- **Five-section** -->
+    <!-- Five-section -->
 
-        <section class="five-section">
-            <div class="banner-content">
-                <h1>Get a chance to have an Amazing morning</h1>
-                <p>
-                    We are giving you are one time opportunity to experience a better life with coffee.
-                </p>
+    <section class="five-section">
+        <div class="banner-content" data-aos="fade-right">
+            <h1>Get a chance to have an Amazing morning</h1>
+            <p>
+                We are giving you are one time opportunity to experience a better life with coffee.
+            </p>
 
-                <button>Order Now</button>
-            </div>
+            <button>Order Now</button>
+        </div>
 
-            <div class="banner-img">
+        <div class="banner-img" data-aos="fade-left">
+            <img src="cup.png" class="cup-img" alt="#">
+        </div>
 
-                <img src="cup.png" class="cup-img" alt="#">
-                <img src="bean.png" class="bean-img" alt="#">
+    </section>
 
-            </div>
+    <!-- six-section -->
 
-        </section>
-
-    <!-- **six-section** -->
-
-    <section class="sex-section">
-        <h1>Our coffee perfection feedback</h1>
+    <section class="six-section">
+        <h1 data-aos="fade-top">Our coffee perfection feedback</h1>
         <p>Our customers has amazing things to say about us</p>
 
 
@@ -225,9 +219,9 @@ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 
             <img src="/3-side-coffee.png" class="blast-bottom" alt="">
 
-            <button class="nav-btn left-btn">&#8592;</button>
+            <button class="nav-btn left-btn" data-aos="fade-right">&#8592;</button>
 
-            <button class="nav-btn right-btn">&#8594;</button>
+            <button class="nav-btn right-btn" data-aos="fade-left">&#8594;</button>
 
             <div class="content">
                 <div class="quote">❝</div>
@@ -249,7 +243,7 @@ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
             </div>
     </section>
 
-    <!-- **footer** -->
+    <!-- footer -->
     <section class="laster-section">
 
         <div class="footer-top">
@@ -257,7 +251,7 @@ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
             <p>Don’t miss out on our latest news, updates, tips and special offers</p>
 
             <div class="input-group subscribe-box">
-                <input type ="email" class="form-control" placeholder="Enter your mail">
+                <input type="email" class="form-control" placeholder="Enter your mail">
 
                 <button class="btn subscribe-btn" type="button">
                     Subscribe
@@ -270,10 +264,10 @@ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
         <footer class="footer-section position-relative">
 
             <!-- Left Cup -->
-            <img src="side-cup-left.png" class="cup-left" alt="">
+            <img src="side-cup-left.png" class="cup-left" alt="" data-aos="fade-right">
 
             <!-- Right Cup -->
-            <img src="side-cup-rigth.png" class="cup-right" alt="">
+            <img src="side-cup-rigth.png" class="cup-right" alt="" data-aos="fade-left">
 
             <div class="container py-5">
                 <div class="row">
@@ -341,25 +335,11 @@ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 
     </section>
 
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 
-
-
-
-
-
-
-
-
-
-
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-
-<script>
-  AOS.init();
-</script>
-
-
-
+    <script>
+        AOS.init();
+    </script>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
