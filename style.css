@@ -1,31 +1,18 @@
 @import url('https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 
-
-/* ***Extra Work*** */
-
 * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
 
-button:hover {
-    background-color: #e6ad4f;
-    transform: translateY(-3px);
-    box-shadow: 0 8px 20px rgba(8, 8, 8, 0.601);
+body p:hover {
+    color: #000;
 }
 
-/* <!-- **Header*** --> */
+/* Header  */
 
-/* .hero {
-    height: 700px;
-    background-image: url(/coffee-hero-sec.jpg);
-    background-size: cover;
-    background-position: center;
-    position: relative;
-
-} */
 .hero {
     height: 700px;
     background-image: url(/coffee-hero-sec.jpg);
@@ -34,18 +21,15 @@ button:hover {
     position: relative;
 }
 
-
 .header {
     position: fixed !important;
     background-image: url(/coffee-hero-sec.jpg);
-        background-size: 1520px;
-    top: 0;
+    background-size: 1520px;
+    margin-top: 0px !important;
     z-index: 9999;
-    width: 100%;
-    padding: 20px 80px;
     position: absolute;
     width: 100%;
-    top: 0;
+    height: 70px !important;
     left: 0;
     padding: 20px 80px;
 }
@@ -56,13 +40,6 @@ button:hover {
     justify-content: space-between;
     align-items: center;
 }
-
-/* 
-.container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-} */
 
 .logo h2 {
     color: #FFFFFF;
@@ -79,6 +56,11 @@ button:hover {
     display: flex;
     list-style: none;
     gap: 90px;
+}
+
+.nav-li a:hover {
+    color: #e6ad4f;
+    cursor: pointer;
 }
 
 .navbar a {
@@ -116,141 +98,25 @@ button:hover {
     font-weight: bold;
 }
 
-.auth-buttons a:hover {
-    background-color: #e6ad4f;
+.sign-up:hover {
+    background-color: transparent !important;
+    border: 1px solid white;
+    color: white;
     transform: translateY(-3px);
-    box-shadow: 0 8px 20px rgba(191, 186, 186, 0.3);
+    box-shadow: 0 12px 20px rgba(191, 186, 186, 0.3);
 }
 
+.sign-in:hover {
+    background-color: transparent !important;
+    color: #e6ad4f;
+    transform: translateY(-2px);
 
-@media (max-width: 992px) {
-
-    .header {
-        padding: 20px 40px;
-    }
-
-    .navbar {
-        margin-right: 0;
-    }
-
-    .navbar ul {
-        gap: 40px;
-    }
-
-    .hero-content {
-        padding: 0 40px;
-        margin-top: 120px;
-    }
-
-    .hero-content h1 {
-        font-size: 180px;
-    }
 }
 
-
-@media (max-width: 768px) {
-
-    .header {
-        padding: 20px;
-    }
-
-    .container {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .navbar {
-        margin-right: 0;
-    }
-
-    .navbar ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 20px;
-        padding-left: 0;
-    }
-
-    .auth-buttons {
-        gap: 15px;
-    }
-
-    .hero {
-        height: auto;
-        min-height: 100vh;
-        padding-bottom: 60px;
-    }
-
-    .hero-content {
-        margin-top: 60px;
-        padding: 0 20px;
-        text-align: center;
-    }
-
-    .hero-content h3 {
-        font-size: 20px;
-    }
-
-    .hero-content h1 {
-        font-size: 120px;
-        line-height: 1;
-    }
-
-    .hero-content p {
-        font-size: 16px;
-        line-height: 1.6;
-        max-width: 100%;
-    }
-}
-
-
-@media (max-width: 576px) {
-
-    .logo h2 {
-        font-size: 28px;
-    }
-
-    .navbar ul {
-        gap: 15px;
-    }
-
-    .navbar a {
-        font-size: 13px;
-    }
-
-    .hero-content h3 {
-        font-size: 18px;
-    }
-
-    .hero-content h1 {
-        font-size: 85px;
-    }
-
-    .hero-content p {
-        font-size: 14px;
-    }
-
-    .sign-up {
-        padding: 8px 18px;
-        font-size: 13px;
-    }
-
-    .sign-in {
-        font-size: 13px;
-    }
-
-    .hero-content button {
-        padding: 10px 22px;
-        font-size: 14px;
-    }
-}
-
-/* header-responsive-end */
-
-/* <!--*Hero-Section***  --> */
+/* Hero-Section */
 
 .hero-content {
     color: white;
-    /* padding-top: 200px; */
     padding: 150px 100px;
 }
 
@@ -263,7 +129,7 @@ button:hover {
 .hero-content h1 {
     font-family: Clicker Script;
     font-weight: 400;
-    font-size: 200px;
+    font-size: 130px !important;
 }
 
 .hero-content p {
@@ -287,9 +153,15 @@ button:hover {
     border: none;
 }
 
-/* <!-- *Header Compelet* --> */
+.hero-content button:hover {
+    background-color: transparent !important;
+    border: 2px solid black;
+    color: black;
+    box-shadow: 9px 9px 10px white;
 
-/* <!-- Second Section --> */
+}
+
+/* Second Section */
 
 .sec-section {
     display: flex;
@@ -300,12 +172,10 @@ button:hover {
     position: relative;
 }
 
-/* TEXT SIDE */
-.sec-section>div:first-child {
-    flex: 1;
+.seconed-sec {
+    margin-left: 70px;
 }
 
-/* IMAGE */
 .sec-section img {
     width: 100%;
     max-width: 821px;
@@ -313,27 +183,32 @@ button:hover {
     display: block;
 }
 
-/* HEADING */
 .sec-section h1 {
+    font-weight: 800;
     color: #502d06;
-    font-family: Playfair Display;
-    font-size: 54px;
+    font-family: Playfair Display !important;
+    font-size: 70px !important;
     margin-bottom: 40px;
 }
 
-/* PARAGRAPH */
+.span-h1 {
+    margin-left: 170px !important;
+}
+
 .sec-section p {
     color: #707070;
-    font-family: Playfair Display;
-    font-size: 20px;
-    line-height: 34px;
+    font-family: Playfair Display !important;
+    font-size: 19px !important;
+    font-weight: 500;
+    line-height: 29px;
     max-width: 600px;
     width: 100%;
 }
 
-/* BUTTON */
 .sec-section button {
-    margin-top: 40px;
+    width: 135px;
+    height: 40px;
+    margin-top: 30px;
     font-family: Playfair Display;
     font-size: 14px;
     background: #f9c06afa;
@@ -341,11 +216,63 @@ button:hover {
     padding: 10px 25px;
     border-radius: 25px;
     border: none;
-    font-weight: bold;
+    font-weight: 900;
     cursor: pointer;
 }
 
-/* ===================== 375px ===================== */
+.sec-section button:hover {
+    background-color: #502e06e6 !important;
+    border: 2px solid black;
+    color: black;
+}
+
+@media (max-width: 320px) {
+
+    .sec-section {
+        flex-direction: column;
+        margin: 40px 15px;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .sec-section h1 {
+        font-size: 55px !important;
+        margin-bottom: 15px;
+        margin-left: -80px !important;
+    }
+
+    .span-h1 {
+        margin-left: -10px !important;
+    }
+
+    .sec-section p {
+        font-size: 15px !important;
+        line-height: 20px;
+        max-width: 100%;
+        margin-left: -35px !important;
+    }
+
+    .coffee-blas {
+        display: none;
+    }
+
+    .sec-section button {
+        width: 122px;
+        height: 40px;
+        margin-top: 30px;
+        font-family: Playfair Display;
+        font-size: 13px;
+        background: #f9c06afa;
+        color: #1E1E1E;
+        padding: 10px 25px;
+        border-radius: 25px;
+        border: none;
+        font-weight: 900;
+        cursor: pointer;
+        margin-left: -60px !important;
+    }
+}
+
 @media (max-width: 375px) {
 
     .sec-section {
@@ -375,7 +302,6 @@ button:hover {
     }
 }
 
-/* ===================== 425px ===================== */
 @media (min-width: 376px) and (max-width: 425px) {
 
     .sec-section {
@@ -399,7 +325,6 @@ button:hover {
     }
 }
 
-/* ===================== 768px ===================== */
 @media (min-width: 426px) and (max-width: 768px) {
 
     .sec-section {
@@ -422,7 +347,6 @@ button:hover {
     }
 }
 
-/* ===================== 1024px ===================== */
 @media (min-width: 769px) and (max-width: 1024px) {
 
     .sec-section {
@@ -444,7 +368,6 @@ button:hover {
     }
 }
 
-/* ===================== 1440px ===================== */
 @media (min-width: 1025px) and (max-width: 1440px) {
 
     .sec-section {
@@ -456,7 +379,6 @@ button:hover {
     }
 }
 
-/* ===================== 2560px ===================== */
 @media (min-width: 2560px) {
 
     .sec-section {
@@ -485,27 +407,18 @@ button:hover {
     }
 }
 
-/* seconed-section-end */
-
-
-
-
-
-/* <!-- **third-section** --> */
-
+/* third-section */
 
 .third-section {
-    margin-top: 200px;
     text-align: center;
     padding: 0 20px;
 }
 
-/* TITLE */
 .third-section h1 {
     color: #502d06;
     font-weight: 700;
     font-family: Playfair Display;
-    font-size: 54px;
+    font-size: 65px !important;
 }
 
 .third-section p {
@@ -514,17 +427,13 @@ button:hover {
     line-height: 34px;
 }
 
-/* CARDS CONTAINER */
 .cards {
     display: flex;
-    gap: 30px;
+    gap: 15px;
     justify-content: center;
     flex-wrap: wrap;
-    /* IMPORTANT */
-    margin: 50px auto;
 }
 
-/* CARD */
 .card {
     position: relative;
     width: 18rem;
@@ -532,20 +441,23 @@ button:hover {
     overflow: visible;
 }
 
-/* IMAGE */
+.card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 16px 40px rgba(74, 74, 74, 0.651);
+
+}
+
 .card-img-top {
     width: 100%;
     height: 200px;
     object-fit: cover;
 }
 
-/* BODY */
 .card-body {
     background-color: rgba(240, 202, 238, 0.533);
     padding: 15px;
 }
 
-/* TEXT */
 .title {
     color: #603809;
     font-size: 22px;
@@ -561,7 +473,6 @@ button:hover {
     font-size: 18px;
 }
 
-/* BUTTON */
 .order-btn {
     position: absolute;
     left: 50%;
@@ -574,7 +485,13 @@ button:hover {
     font-weight: bold;
 }
 
-/* ================= MOBILE ================= */
+.order-btn:hover {
+    background-color: #502e06c9 !important;
+    border: 1px solid rgb(7, 7, 7);
+    color: rgb(5, 5, 5);
+    cursor: pointer;
+}
+
 @media (max-width: 768px) {
 
     .third-section h1 {
@@ -604,7 +521,6 @@ button:hover {
     }
 }
 
-/* ================= 1024px ================= */
 @media (min-width: 769px) and (max-width: 1024px) {
     .cards {
         flex-wrap: wrap;
@@ -616,7 +532,6 @@ button:hover {
     }
 }
 
-/* ================= 1440px ================= */
 @media (min-width: 1440px) {
     .cards {
         max-width: 1200px;
@@ -624,10 +539,7 @@ button:hover {
     }
 }
 
-/* thirad-section-end */
-
-/* <!-- **Fourth-section** --> */
-
+/* Fourth-section */
 
 .coffee-blas-2 {
     position: absolute;
@@ -641,7 +553,7 @@ button:hover {
 }
 
 .title-section {
-    margin-top: 200px;
+    margin-top: 140px;
     text-align: center;
 }
 
@@ -650,7 +562,7 @@ button:hover {
     font-weight: 700;
     font-family: Playfair Display;
     font-style: Bold;
-    font-size: 54px;
+    font-size: 65px;
     margin-bottom: 20px;
 }
 
@@ -668,7 +580,8 @@ button:hover {
     height: 100%;
 
 }
-.benefit-card{
+
+.benefit-card {
     opacity: 1 !important;
 }
 
@@ -725,18 +638,19 @@ button:hover {
 }
 
 .title-section-2 {
+    margin-left: 300px !important;
+    width: 900px;
     margin-top: 50px;
     line-height: 2px;
     text-align: center;
 }
 
 .title-section-2 h1 {
+    margin-top: 50px !important;
     color: #603809;
-    font-weight: 700;
+    font-weight: 800;
     font-family: Playfair Display;
-    font-style: Bold;
-    font-size: 30pxpx;
-    margin-bottom: 20px;
+    font-size: 50px !important;
 }
 
 .title-section-2 p {
@@ -749,37 +663,68 @@ button:hover {
 }
 
 .title-section-2 button {
+    margin-top: 38px;
+    height: 50px;
+    width: 130px;
     font-family: Playfair Display;
-    font-weight: 400;
-    font-size: 14px;
+    font-weight: 700 !important;
+    font-size: 18px;
     background: #f9c06afa;
     color: #1E1E1E;
-    padding: 20px 35px;
+    padding: 15px;
     border-radius: 25px;
     text-decoration: none;
-    font-weight: bold;
     border: none;
 
 }
 
-/* <!-- **Five-section** --> */
+.title-section-2 button:hover {
+    background-color: #502e06c9 !important;
+    border: 1px solid rgb(7, 7, 7);
+    color: rgb(5, 5, 5);
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(74, 74, 74, 0.651);
+
+}
+
+@media (max-width: 320px) {
+
+    .title-section h1 {
+        color: #502d06;
+        font-weight: 700;
+        font-family: Playfair Display;
+        font-style: Bold;
+        font-size: 65px;
+        margin-bottom: 20px;
+        margin-top: 5px !important;
+    }
+
+    .title-section p {
+        color: #707070;
+        font-weight: 400;
+        font-family: Playfair Display;
+        font-style: Regular;
+        font-size: 18px !important;
+
+    }
+
+
+}
+
+/* Five-section */
 
 .five-section {
-    margin-top: 100px;
-    min-height: 600px;
+    height: 500px;
+    margin-top: 50px !important;
     background-image: url(/coffee-banner.png);
     background-size: cover;
-    background-position: center;
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 80px 90px;
-    gap: 40px;
-    position: relative;
+    justify-content: space-evenly;
+    padding: 60px 60px;
+    gap: 90px !important;
     overflow: hidden;
 }
 
-/* LEFT CONTENT */
 .banner-content {
     max-width: 600px;
     z-index: 2;
@@ -810,7 +755,14 @@ button:hover {
     cursor: pointer;
 }
 
-/* RIGHT IMAGES (CLEAN FLEX, NOT ABSOLUTE) */
+.banner-content button:hover {
+    background-color: transparent !important;
+    border: 1px solid white;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 12px 15px rgba(74, 74, 74, 0.651);
+}
+
 .banner-img {
     display: flex;
     align-items: center;
@@ -825,10 +777,10 @@ button:hover {
 
 .bean-img {
     width: 530px;
+    margin-top: 100px !important;
     max-width: 100%;
 }
 
-/* ================= 1024px ================= */
 @media (max-width: 1024px) {
 
     .five-section {
@@ -849,7 +801,6 @@ button:hover {
     }
 }
 
-/* ================= TABLET ================= */
 @media (max-width: 768px) {
 
     .five-section {
@@ -884,7 +835,6 @@ button:hover {
     }
 }
 
-/* ================= MOBILE 375 ================= */
 @media (max-width: 375px) {
 
     .five-section {
@@ -907,7 +857,29 @@ button:hover {
     }
 }
 
-/* ================= LARGE SCREEN ================= */
+@media (max-width: 320px) {
+
+    .five-section {
+        padding: 40px 20px;
+    }
+
+    .banner-content h1 {
+        font-size: 28px;
+        line-height: 38px;
+    }
+
+    .banner-content p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .cup-img,
+    .bean-img {
+        width: 40%;
+        margin-bottom: 20px !important;
+    }
+}
+
 @media (min-width: 1440px) {
     .five-section {
         max-width: 1400px;
@@ -915,28 +887,19 @@ button:hover {
     }
 }
 
-/* fivth-section-responsive */
+/* <six-section */
 
-
-
-
-
-
-
-/* fivth-section-end */
-
-/* <!-- **six-section** --> */
-
-.sex-section h1 {
+.six-section h1 {
+    margin-top: 60px !important;
     color: #502d06;
-    font-weight: 700;
+    font-weight: 800;
     font-family: Playfair Display;
     font-style: Bold;
-    font-size: 54px;
+    font-size: 60px;
     margin-bottom: 20px;
 }
 
-.sex-section p {
+.six-section p {
     color: #4f4e4e;
     font-weight: 400;
     font-family: Playfair Display;
@@ -944,7 +907,7 @@ button:hover {
     font-size: 20px;
 }
 
-.sex-section {
+.six-section {
     text-align: center;
     padding: 100px 0;
     background: #fff;
@@ -958,6 +921,14 @@ button:hover {
     position: relative;
     padding: 80px 60px 120px;
     overflow: visible;
+}
+
+.feedback-card:hover {
+    margin-top: 30px;
+    border: 1px solid black;
+    transform: translateY(-3px);
+    box-shadow: 0 18px 25px rgba(0, 0, 0, 0.15);
+    background: #f568b125;
 }
 
 .blast-top {
@@ -1034,11 +1005,7 @@ button:hover {
     font-size: 20px;
 }
 
-/* sixth-section-responsive */
-
-/* sixth-section-end */
-
-/* <!-- **footer** --> */
+/* footer */
 
 .footer-top {
     background-image: url(/coffee-banner-footer.png);
@@ -1055,7 +1022,6 @@ button:hover {
     font-weight: 700;
     font-style: Bold;
     padding-left: 120px;
-    /* width: 600px; */
 }
 
 .footer-top p {
@@ -1100,7 +1066,6 @@ button:hover {
     background-position: center;
     padding: 100px 200px;
 }
-
 
 .footer-logo {
     color: #FFFFFF;
@@ -1179,7 +1144,6 @@ button:hover {
     width: 330px;
 }
 
-
 .menu-toggle {
     display: none;
     background: none;
@@ -1188,7 +1152,6 @@ button:hover {
     font-size: 32px;
     cursor: pointer;
 }
-
 
 @media (max-width: 992px) {
 
@@ -1336,8 +1299,6 @@ button:hover {
         height: 50px !important;
     }
 }
-
-/* header-and-hero-section-start */
 
 @media (max-width:768px) {
 
@@ -1667,5 +1628,3 @@ button:hover {
     }
 
 }
-
-/* header-and-hero-section-end */
